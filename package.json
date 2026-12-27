@@ -27,9 +27,9 @@
     "test": "npm run build && node --test"
   },
   "devDependencies": {
-    "@tsconfig/node22": "22.0.7",
+    "@tsconfig/node22": "22.0.8",
     "@types/lodash": "4.17.28",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@types/object-hash": "3.0.6",
     "tsc-watch": "7.2.1",
     "typescript": "5.9.3"
